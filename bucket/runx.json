@@ -1,13 +1,13 @@
 {
-  "version": "0.11.1",
-  "description": "Native governed runtime for agent skills, tools, graphs, and packets.",
+  "version": "0.12.0",
+  "description": "Native governed runtime for agent skills, tools, workflows, and packets.",
   "homepage": "https://runx.ai",
   "license": "Apache-2.0",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/runxhq/runx/releases/download/cli-v0.11.1/runx-0.11.1-x86_64-pc-windows-msvc.zip",
-      "hash": "b38eeaf546f9e7870a5e3c2aab154e0c3f0c96eb1f21bedd59f90f826bf0fe10",
-      "extract_dir": "runx-0.11.1-x86_64-pc-windows-msvc",
+      "url": "https://github.com/runxhq/runx/releases/download/cli-v0.12.0/runx-0.12.0-x86_64-pc-windows-msvc.zip",
+      "hash": "df83a13ecadfa10b8488f368437a1a9e09f21261cf93de3e3340e07459f4d891",
+      "extract_dir": "runx-0.12.0-x86_64-pc-windows-msvc",
       "bin": "runx.exe"
     }
   },
